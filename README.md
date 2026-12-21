@@ -3,6 +3,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only-brightgreen.svg)](RelativeDirectInjective.lean)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Unsolved Science PR #4999](https://img.shields.io/badge/Unsolved%20Science-PR%20%234999-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4999)
 
 Machine-checked standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports) resolution of the C2/D2 reduction question in **Problem 11.7 (Direct-Injectivity Relative to a Proper Class)** from:
 
