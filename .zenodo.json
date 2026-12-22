@@ -1,0 +1,28 @@
+{
+  "title": "C2 and D2 Reduction Characterization for Relative Direct-Injectivity and Direct-Projectivity (Lean 4)",
+  "description": "<p>This work resolves the second standalone question of Problem 11.7 (pp. 344–345) of R. J. Pandey and A. K. Pandey, <em>Purity in Module Theory and Its Relatives: A Survey of Foundations, Recent Advances and Open Problems</em>, <em>Scholars Journal of Physics, Mathematics and Statistics</em> 13(10) (2026), 331–349, DOI <code>10.36347/sjpms.2026.v13i10.002</code> (<code>FORM-20821</code>). For a proper class P of short exact sequences, a module is P-direct-injective if every P-submodule isomorphic to a direct summand is a direct summand, with P-direct-projective defined dually; the question asks when these notions reduce to classical C2 and D2.</p><p>Over any associative unital ring R and Buchsbaum–Sklyarenko proper class P, we prove that if every P-direct-injective module is C2 then every P-injective module is injective, and whenever P has enough P-injectives (including all injectively cogenerated classes and tensor-type purities), P-direct-injective = C2 iff P is all short exact sequences (<code>c2_reduction_iff_all</code>). Dually, when P has enough P-projectives, P-direct-projective = D2 iff P is all short exact sequences (<code>d2_reduction_iff_all</code>). Simultaneous C2/D2 reduction thus holds iff P is all short exact sequences whenever P has enough P-injectives or P-projectives (<code>both_reduction_iff_all</code>). A sharp counterexample over the DVR ℤ_(2) shows enough P-injectives cannot be dropped: the projectively generated class P_ℚ is strictly proper (<code>P_Q_ne_all</code>) and fails D2 reduction (<code>P_Q_d2_fails</code>), yet every P_ℚ-direct-injective module is C2 (<code>P_Q_c2_holds</code>).</p><p>All 10 audited main theorems are verified in <code>RelativeDirectInjective.lean</code> (5,129 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file with zero custom axioms, paired with <code>verify_all.py</code>. GitHub: https://github.com/sntntHb/relative-direct-injective-p11-7-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "module theory",
+    "proper classes",
+    "C2 modules",
+    "D2 modules",
+    "relative direct-injectivity",
+    "relative homological algebra"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.36347/sjpms.2026.v13i10.002",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
